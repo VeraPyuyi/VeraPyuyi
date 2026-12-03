@@ -46,10 +46,11 @@
 Public pull requests authored by me and merged into projects maintained by others.
 
 <!-- CONTRIBUTIONS:START -->
-**✦ 8 merged PRs · 4 upstream projects ✦**
+**✦ 9 merged PRs · 5 upstream projects ✦**
 
 | Project | Merged PR | Merged (UTC) |
 | :--- | :--- | :--- |
+| [The-Brotherhood-of-SCU/Bugaoshan](https://github.com/The-Brotherhood-of-SCU/Bugaoshan) | [#452 — fix\(exam\): 导出日历时跳过无效考试时间](https://github.com/The-Brotherhood-of-SCU/Bugaoshan/pull/452) | 2026-12-02 |
 | [Lody](https://github.com/LodyAI/Lody) | [#72 — fix: align the workspace Node runtime floor](https://github.com/LodyAI/Lody/pull/72) | 2026-09-13 |
 | [heym](https://github.com/heymrun/heym) | [#277 — fix: clarify plugin node panel states](https://github.com/heymrun/heym/pull/277) | 2026-07-02 |
 |  | [#276 — fix: make plugin dependency locking cross-platform](https://github.com/heymrun/heym/pull/276) | 2026-07-01 |

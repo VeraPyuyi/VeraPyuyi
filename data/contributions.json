@@ -1,5 +1,12 @@
 [
   {
+    "repository": "The-Brotherhood-of-SCU/Bugaoshan",
+    "number": 452,
+    "title": "fix(exam): 导出日历时跳过无效考试时间",
+    "url": "https://github.com/The-Brotherhood-of-SCU/Bugaoshan/pull/452",
+    "merged_at": "2026-12-02T05:38:56Z"
+  },
+  {
     "repository": "LodyAI/Lody",
     "number": 72,
     "title": "fix: align the workspace Node runtime floor",
