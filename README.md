@@ -36,7 +36,7 @@
 | 📝 [Research Workflow Skills](https://github.com/VeraPyuyi/research-workflow-skills) | Composable skills for theory, experiments, and paper preparation. [Codex-native edition](https://github.com/VeraPyuyi/research-workflow-skills/tree/codex-native). |
 | 🖥️ [DotControl](https://github.com/VeraPyuyi/DotControl) | Local-first desktop tools for using Dot across computers. |
 | 🧪 [PromptControlLab](https://github.com/VeraPyuyi/prompt_control_lab) | Local prompt evaluation, optimization, and research diagnostics. |
-| 🧭 [fields-study-flow](https://github.com/VeraPyuyi/fields-study-flow) | Traceable AI/CS learning roadmaps, paper study plans, and agent-ready tools. |
+| 🧭 [fields-study-flow](https://github.com/VeraPyuyi/fields-study-flow) | Learn AI for Science by doing: make sense of results beyond your field, prepare for interviews, and present your findings to your supervisor. |
 | 🗂️ [Sidebar Organizer](https://github.com/VeraPyuyi/codex-sidebar-organizer) | A lightweight plugin that organizes desktop projects and chats while preserving pins. |
 | 🐟 [想要变成鹰的鱼](https://github.com/VeraPyuyi/fish-wants-to-be-a-bird) | A Chinese WebGAL visual-novel prologue. [Play in your browser](https://verapyuyi.github.io/fish-wants-to-be-a-bird/). |
 | ♟️ [SCU-MathModeling-Chessboard](https://github.com/VeraPyuyi/SCU-MathModeling-Chessboard) | MATLAB chessboard-modeling coursework. |
